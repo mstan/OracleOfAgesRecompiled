@@ -1,0 +1,71 @@
+{
+  "scope": "native full-map atlas, not simultaneous simulation or gameplay completion",
+  "engine_commit": "5db70a96db3a873450a1bc30cd821c427dc9d0a9",
+  "worlds": [
+    {
+      "world": "present",
+      "file": "seamless-atlas-present.png",
+      "dimensions": [
+        2240,
+        1792
+      ],
+      "rooms": 196,
+      "sha256": "22ed3bd1f40e7107eef8a396c4d6c7b5f23f3ad1981ae4991f1b7146064c2594",
+      "producer_exe_sha256s": [
+        "5a13506bb674da7d1bd4b64dfe3083d76ddb7f875196e2d857d82c07dbb60265"
+      ],
+      "session": "G:\\Temp\\Codex\\oracles-20261027\\ages-overworld-atlases-02",
+      "prerequisites": {
+        "story_flags": "unchanged from exact input fixture",
+        "fixture_global_flags_hex": "00040000020000200000000000000000",
+        "fixture_companion": 0,
+        "atlas_companion": "fixture",
+        "seasons_natzu_modifier": null,
+        "seasonal_warp_preserve_bit": 64,
+        "warp_transition": 132,
+        "warp_position": 85,
+        "source_fixed_tilesets": "unchanged",
+        "world_hook": false,
+        "native_view": true,
+        "settle_initial_frames": 64,
+        "settle_retry_frames": 8,
+        "settle_retries": 20,
+        "rendering": "native VRAM/metatiles/palettes/OAM; exclude Link and season-info overlay"
+      },
+      "input_fixture_sha256": "7701bee43daed580e36394b43d3debaf811a92de67da2989a2af61364016bc7d"
+    },
+    {
+      "world": "past",
+      "file": "seamless-atlas-past.png",
+      "dimensions": [
+        2240,
+        1792
+      ],
+      "rooms": 196,
+      "sha256": "bd62ec0e03dc8fc6ba0715722d05eec36c8ae3f8171cb0fd205ecb2b8e96187a",
+      "producer_exe_sha256s": [
+        "5a13506bb674da7d1bd4b64dfe3083d76ddb7f875196e2d857d82c07dbb60265"
+      ],
+      "session": "G:\\Temp\\Codex\\oracles-20261027\\ages-overworld-atlases-02",
+      "prerequisites": {
+        "story_flags": "unchanged from exact input fixture",
+        "fixture_global_flags_hex": "00040000020000200000000000000000",
+        "fixture_companion": 0,
+        "atlas_companion": "fixture",
+        "seasons_natzu_modifier": null,
+        "seasonal_warp_preserve_bit": 64,
+        "warp_transition": 132,
+        "warp_position": 85,
+        "source_fixed_tilesets": "unchanged",
+        "world_hook": false,
+        "native_view": true,
+        "settle_initial_frames": 64,
+        "settle_retry_frames": 8,
+        "settle_retries": 20,
+        "rendering": "native VRAM/metatiles/palettes/OAM; exclude Link and season-info overlay"
+      },
+      "input_fixture_sha256": "7701bee43daed580e36394b43d3debaf811a92de67da2989a2af61364016bc7d"
+    }
+  ],
+  "reference_commit": "21c924afdc8a13225e849214479d5113da2ec226"
+}

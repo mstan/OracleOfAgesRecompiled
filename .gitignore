@@ -22,6 +22,11 @@
 !/oracle_world.h
 !/oracle_mods.c
 !/oracle_mods.h
+!/docs/
+!/docs/assets/
+!/docs/assets/seamless-atlas-present.png
+!/docs/assets/seamless-atlas-past.png
+!/docs/assets/atlas-provenance.json
 
 # Reference: intentionally excluded local artifacts.
 # roms/                  copyrighted ROM image; provide your own dump
