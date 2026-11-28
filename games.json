@@ -1,0 +1,12 @@
+{
+  "engine_revision": "12cf888903c97fd9a0e0a0831f0748e5cb286c9d",
+  "default": "ages",
+  "games": {
+    "ages": {
+      "title": "The Legend of Zelda: Oracle of Ages",
+      "model": "cgb",
+      "sha256": "0b56b78a9e45452e98c33edd111234931f1e034dc097f6f23082eb8db6055474",
+      "boxart": "assets/boxart/ages.tga"
+    }
+  }
+}
