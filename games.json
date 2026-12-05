@@ -1,0 +1,22 @@
+{
+  "format": 2,
+  "id": "oracle-of-ages",
+  "name": "The Legend of Zelda: Oracle of Ages",
+  "engine_revision": "1fec38289667fa376edfd10c791f283f3008f64d",
+  "default": "ages",
+  "games": {
+    "ages": {
+      "title": "The Legend of Zelda: Oracle of Ages",
+      "model": "cgb",
+      "sha256": "0b56b78a9e45452e98c33edd111234931f1e034dc097f6f23082eb8db6055474",
+      "boxart": "assets/boxart/ages.tga",
+      "legacy_save": "Oracle_of_Ages",
+      "mod": "builtin:ages-adaptive",
+      "mod_author": "gbcllr and Oracle Recomp contributors"
+    }
+  },
+  "features": [
+    "oracle-native-data",
+    "oracle-owner-cache"
+  ]
+}
