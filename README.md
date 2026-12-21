@@ -47,6 +47,8 @@ The launcher can bring in an older `Oracle_of_Ages.sav` once, keeping the origin
 
 ## Controls
 
+Under **Mods > Adaptive Widescreen > Camera**, set the starting zoom or edit bindings. Flick the right stick up or down, scroll the wheel, or press = or -. Reset with a left flick, middle click or number-row 0.
+
 Move with the arrow keys. **Z / X** act as A / B and **Enter / Right Shift** as Start / Select. **Esc** opens settings and Mods. Hold **Tab** for double speed. You can rebind controls in the launcher.
 
 ## Reporting problems
